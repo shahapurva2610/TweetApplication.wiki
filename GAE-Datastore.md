@@ -13,9 +13,10 @@ Last_name - user information
 
 Timestamp - time & date of post
 
-Picture - profile photo
+Picture - profile photo of user
 
-status - message
+status - message which posted
 
-user_id - unique fb id
+user_id - unique id of user to login into fb
 
+visited - Number of times tweet views
