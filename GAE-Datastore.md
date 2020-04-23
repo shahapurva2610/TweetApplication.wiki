@@ -20,3 +20,5 @@ status - message which posted
 user_id - unique id of user to login into fb
 
 visited - Number of times tweet views
+
+This Data store updated by java servlet. Here TweetDataServlet class manage the adding, deletion & update of entities of datastore.
