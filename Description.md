@@ -1,4 +1,4 @@
-## Git Hub link - https://github.com/shahapurva2610/Tweeting-App
+## Git Hub link - https://github.com/shahapurva2610/TweetApplication
 
 ![](https://github.com/shahapurva2610/TweetApplication/blob/master/Commits.PNG)
 
