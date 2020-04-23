@@ -1,21 +1,21 @@
 ## Git Hub link - https://github.com/shahapurva2610/Tweeting-App
 
-- 1.commit
+![](https://github.com/shahapurva2610/TweetApplication/blob/master/Commits.PNG)
 
-Java: 
+Java class: 
 
-Datastore servlet - Accesing with GAE dataabase
+TweetDataservlet - Connection with GAE database
 
-JSP:
+JSP pages:
 
-FriendsTweet - To fetch & show other frineds' tweets 
+friends_tweets_list - To fetch & show other friends' tweets 
 
-TopTweets - To fetch & show top 10 tweets
+top_tweet_list - To fetch & show top 10 tweets
 
-GetTweets - Fetching, Showing & Sharing own tweets 
+my_tweets_list - Fetching, Showing & Sharing own tweets 
 
-Tweet - Posting new tweet
+tweet_home - Posting new tweet
 
-
+view_shared_tweet - View shared post 
 
 
