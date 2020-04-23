@@ -1,1 +1,1 @@
-htttp://csweb01.csueastbay.edu/~rb9882/TweetDataServlet_java_class.docx
+http://csweb01.csueastbay.edu/~rb9882/javadoc/
