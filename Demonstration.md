@@ -17,7 +17,7 @@
 
 ![](https://github.com/shahapurva2610/TweetApplication/blob/master/share%20tweet.PNG)
 
-
+![](https://github.com/shahapurva2610/TweetApplication/blob/master/post.PNG)
 
 - Viewing top 10 Tweets
 
